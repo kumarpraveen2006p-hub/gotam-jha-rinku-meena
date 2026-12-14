@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gotam Jha - Education & Learning Hub</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background: linear-gradient(135deg, #0f172a, #1e293b);
+            color: #ffffff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 15px;
+        }
+        .card {
+            background: #ffffff;
+            color: #1e293b;
+            max-width: 400px;
+            width: 100%;
+            border-radius: 20px;
+            padding: 28px 22px;
+            text-align: center;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+        }
+        .badge {
+            display: inline-block;
+            background: #e0f2fe;
+            color: #0284c7;
+            font-size: 12px;
+            font-weight: 700;
+            padding: 5px 12px;
+            border-radius: 50px;
+            margin-bottom: 12px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        .profile-icon {
+            width: 75px;
+            height: 75px;
+            background: #0284c7;
+            color: #fff;
+            font-size: 28px;
+            font-weight: bold;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 14px;
+            box-shadow: 0 6px 15px rgba(2, 132, 199, 0.3);
+        }
+        h1 {
+            font-size: 24px;
+            font-weight: 800;
+            color: #0f172a;
+            margin-bottom: 6px;
+        }
+        .subtitle {
+            font-size: 14px;
+            color: #475569;
+            margin-bottom: 18px;
+            line-height: 1.5;
+        }
+        .features {
+            text-align: left;
+            background: #f8fafc;
+            padding: 14px 16px;
+            border-radius: 12px;
+            margin-bottom: 22px;
+            border: 1px solid #e2e8f0;
+        }
+        .features li {
+            list-style: none;
+            font-size: 14px;
+            color: #334155;
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .features li:last-child {
+            margin-bottom: 0;
+        }
+        .check {
+            color: #16a34a;
+            font-weight: bold;
+        }
+        .tg-btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            width: 100%;
+            background: #0088cc;
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 17px;
+            font-weight: 700;
+            padding: 15px 20px;
+            border-radius: 12px;
+            box-shadow: 0 8px 20px rgba(0, 136, 204, 0.35);
+            transition: transform 0.2s ease, background 0.2s ease;
+        }
+        .tg-btn:hover {
+            background: #0077b5;
+            transform: translateY(-2px);
+        }
+        .tg-btn:active {
+            transform: scale(0.98);
+        }
+        .footer-note {
+            font-size: 11px;
+            color: #94a3b8;
+            margin-top: 14px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <div class="badge">Official Education Channel</div>
+        <div class="profile-icon">GJ</div>
+        <h1>Gotam Jha</h1>
+        <p class="subtitle">Daily Study Notes, Exam Updates aur Smart Learning Tips ke liye hamare official channel se judein.</p>
+        
+        <ul class="features">
+            <li><span class="check">✔</span> Daily Free Study Material & PDFs</li>
+            <li><span class="check">✔</span> Important Exam & Career Updates</li>
+            <li><span class="check">✔</span> Regular Quiz & Doubt Guidance</li>
+        </ul>
+
+        <a href="https://t.me/+zvln78JOyypmZTI0" target="_blank" rel="noopener noreferrer" class="tg-btn" id="joinBtn">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.894 8.221l-1.97 9.28c-.145.658-.537.818-1.084.508l-3-2.21-1.446 1.394c-.14.18-.357.295-.6.295-.002 0-.003 0-.005 0l.213-3.054 5.56-5.022c.24-.213-.054-.334-.373-.121l-6.869 4.326-2.96-.924c-.64-.203-.658-.64.135-.954l11.566-4.458c.538-.196 1.006.128.832.94z"/>
+            </svg>
+            Join Telegram Channel
+        </a>
+
+        <p class="footer-note">100% Free Educational Community • Click above to join</p>
+    </div>
+
+    <script>
+        document.getElementById('joinBtn').addEventListener('click', function() {
+            window.location.href = "https://t.me/+zvln78JOyypmZTI0";
+        });
+    </script>
+
+</body>
+</html>
